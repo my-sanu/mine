@@ -79,7 +79,7 @@ git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
 
 Navigate into the project directory:
 
-cd YOUR-REPOSITORY
+cd mine
 
 3. Run locally
 
@@ -87,15 +87,6 @@ Open "index.html" in your browser.
 
 No installation or build process is required.
 
-🌐 Deployment
-
-This project can be hosted for free using:
-
-- "Vercel" (https://vercel.com/)
-- "GitHub Pages" (https://pages.github.com/)
-- "Netlify" (https://www.netlify.com/)
-
-Simply upload the project files and deploy.
 
 📌 Future Improvements
 
