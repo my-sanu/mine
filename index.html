@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanu | Digital Journey: Code, Mathematics, Science &amp; Philosophy</title>
+<meta name="description" content="The portfolio of Sanu, a student programmer from India exploring code, mathematics, physics, philosophy and AI.">
+<meta property="og:title" content="Sanu | Digital Journey">
+<meta property="og:description" content="Exploring the universe of ideas.">
+<meta name="theme-color" content="#f8f7f3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23b8964f'/%3E%3Ctext x='16' y='22' font-size='18' font-family='serif' text-anchor='middle' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--ink:#1a1917;--mute:#625e58;--lav:#c4b7df;--beige:#ded3c2;--gold:#8a6d2f;--line:#e3ded3;--serif:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:300 1rem/1.7 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12}
+h2{font-size:clamp(2.2rem,5.5vw,4.2rem);margin-bottom:2.5rem;max-width:16ch}
+h3{font-size:1.5rem;margin-bottom:.5rem}
+.wrap{width:min(1120px,100% - 3rem);margin:auto}
+section{padding:clamp(5rem,10vw,9rem) 0;scroll-margin-top:60px}
+.k{font-size:.7rem;font-weight:500;letter-spacing:.2em;color:var(--gold);margin-bottom:1rem}
+header{position:sticky;top:0;z-index:20;background:rgba(248,247,243,.9);backdrop-filter:blur(12px)}
+nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;gap:.7rem;align-items:center;font:500 1.05rem/1.1 var(--serif)}
+.logo i{width:34px;height:34px;border-radius:50%;background:#b8964f;color:#fff;display:grid;place-items:center;font-style:normal}
+.logo small{display:block;font:400 .55rem Inter,sans-serif;letter-spacing:.2em;color:var(--mute)}
+#menu{display:flex;gap:1.6rem;align-items:center;font-size:.72rem;font-weight:500;letter-spacing:.08em}
+#menu a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);border:1px solid var(--ink);border-radius:99px;padding:.65rem 1.3rem;font-size:.75rem;letter-spacing:.08em;transition:.3s}
+#menu .btn:hover,.btn:hover{background:transparent;color:var(--ink)}
+.alt{background:transparent;color:var(--ink);border-color:#bdb6a8}
+.alt:hover{border-color:var(--ink)}
+#burger{display:none;font-size:1.6rem;width:44px;height:44px}
+.hero{position:relative;min-height:calc(100vh - 72px);min-height:calc(100svh - 72px);display:grid;place-items:center;text-align:center;overflow:hidden;padding:4rem 0;isolation:isolate}
+.hero>*:not(.wrap){position:absolute;z-index:-1;pointer-events:none;translate:calc(var(--x,0)*var(--d,10px)) calc(var(--y,0)*var(--d,10px))}
+.orbit{width:max(960px,100vw);left:calc(50% - max(480px,50vw));top:calc(50% - max(480px,50vw));fill:none;stroke:#b8964f}
+.orbit g{transform-origin:500px 500px;animation:spin 90s linear infinite}
+.blob{border-radius:48% 52% 56% 44%/46% 44% 56% 54%;animation:morph 14s ease-in-out infinite alternate}
+.b1{width:min(400px,84vw);aspect-ratio:1;left:calc(50% - min(200px,42vw));top:calc(50% - 220px);background:radial-gradient(circle at 40% 25%,#efecf7,#d9d4e6 75%,#cfc8da)}
+.b2{width:clamp(64px,10vw,124px);aspect-ratio:1;left:8%;top:18%;--d:28px;background:radial-gradient(circle at 35% 25%,#eee6f8,var(--lav) 60%,#b5a5bd)}
+.b3{width:clamp(56px,10vw,120px);aspect-ratio:1;right:9%;bottom:14%;--d:-22px;animation-delay:-6s;background:radial-gradient(circle at 35% 25%,#f4efe6,var(--beige) 60%,#c3b7a6)}
+.badge{display:inline-block;border:1px solid #b8964f;border-radius:99px;padding:.2rem .9rem}
+h1{font-size:clamp(3.1rem,10vw,8rem);line-height:1.02;letter-spacing:-.02em}
+h1 em{display:block;font-size:.72em;color:#4d4a46}
+.sub{font-size:clamp(1.05rem,2vw,1.25rem);max-width:36rem;margin:1.6rem auto .8rem;line-height:1.55}
+.hero .fine{font-size:.85rem;color:var(--mute);max-width:30rem;margin:auto}
+.disc{display:inline-grid;justify-items:center;gap:.5rem;margin-top:2.2rem;font-size:.72rem;letter-spacing:.14em;color:var(--mute)}
+.disc b{width:40px;height:40px;border:1px solid var(--line);background:#fff9;border-radius:50%;display:grid;place-items:center;animation:bob 2s ease-in-out infinite}
+.hero .wrap>*{animation:up .9s both}
+.hero .wrap>:nth-child(2){animation-delay:.1s}.hero .wrap>:nth-child(n+3){animation-delay:.25s}
+.two{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(2rem,7vw,6rem);align-items:center}
+.words{font:italic 400 clamp(3rem,8vw,6rem)/1.15 var(--serif);border:1px solid #d9ccae;border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;padding:0 12%}
+.words span:nth-child(2){align-self:flex-end;color:#8d7db3}.words span:nth-child(3){padding-left:18%}
+.two p{margin-bottom:1.2rem}
+.lead:first-letter{float:left;font:4.2rem/.95 var(--serif);padding:.1em .12em 0 0}
+dl{border-top:1px solid var(--line);margin-top:2rem;font-size:.9rem}
+dl div{display:flex;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--line)}
+dt{width:6.5rem;flex:none;color:var(--gold)}
+#ints{display:grid;grid-template-columns:repeat(6,1fr);gap:0 2.5rem}
+.int{grid-column:span 2;border-top:1px solid #cfc8ba;padding:2rem 0 3rem;color:var(--mute);font-size:.92rem}
+.int:nth-child(-n+2){grid-column:span 3}
+.int h3{color:var(--ink)}
+.int svg{width:64px;height:64px;fill:none;stroke:var(--gold);stroke-width:1.2;margin-bottom:1.5rem;transition:transform .6s}
+.int:hover svg{transform:rotate(18deg) scale(1.12)}
+#works{display:grid;grid-template-columns:repeat(2,1fr);gap:4rem 2.5rem}
+.art{aspect-ratio:16/10;border-radius:4px 80px 4px 4px;display:grid;place-items:center;overflow:hidden;margin-bottom:1.3rem;background:var(--c);color:#3d354c}
+.art>*{transition:transform .6s;max-width:100%}
+.art svg{width:70%;fill:none;stroke:currentColor}
+.art img{width:100%;height:100%;object-fit:cover}
+article:hover .art>:not(img){transform:scale(1.08)}
+article p{color:var(--mute);font-size:.92rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0;list-style:none;font-size:.7rem}
+.tags li{border:1px solid var(--line);border-radius:99px;padding:.1rem .7rem}
+.acts{display:flex;flex-wrap:wrap;gap:.7rem}
+.langs{font-size:clamp(2.4rem,7vw,5.5rem);font-family:var(--serif);line-height:1.4;list-style:none;display:flex;flex-wrap:wrap;column-gap:.5em;margin-bottom:3rem}
+.langs li:not(:last-child)::after{content:"·";color:#b8964f;margin-left:.5em}
+.fields{list-style:none;columns:2;column-gap:3rem;font:italic clamp(1.25rem,3vw,2rem) var(--serif)}
+.fields li{border-bottom:1px solid var(--line);padding:1rem 0;break-inside:avoid;transition:.3s}
+.fields li:hover{padding-left:.8rem;color:var(--gold)}
+.notes{background:var(--ink);color:#f3efe6;position:relative;overflow:hidden}
+.notes::before{content:"";position:absolute;width:620px;height:620px;border:1px solid #b8964f55;border-radius:50%;right:-220px;top:-180px;box-shadow:0 0 0 40px #b8964f0d,0 0 0 41px #b8964f33}
+.notes .wrap{position:relative}
+blockquote{font:italic clamp(2.3rem,6.5vw,5rem)/1.2 var(--serif);max-width:15ch;margin:2rem 0 5rem}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;font-size:.92rem;color:#bdb8ae}
+.three h3{color:var(--lav)}
+.contact{text-align:center}
+.contact h2{margin:0 auto 2.5rem}
+.contact .acts{justify-content:center;margin-top:1.5rem}
+.reach{list-style:none;max-width:560px;margin:3rem auto 0;text-align:left;border-top:1px solid var(--line)}
+.reach a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem 1rem;padding:1rem 0;border-bottom:1px solid var(--line);font:italic 1.15rem var(--serif);overflow-wrap:anywhere;transition:.3s}
+.reach span{font:500 .7rem/2.2 Inter,sans-serif;letter-spacing:.15em;color:var(--gold)}
+.reach a:hover{padding-left:.8rem}
+footer{border-top:1px solid var(--line);padding:3rem 0;font-size:.82rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+#toast{position:fixed;left:50%;bottom:1.5rem;translate:-50% 200%;background:var(--ink);color:var(--bg);padding:.7rem 1.2rem;border-radius:99px;font-size:.8rem;width:max-content;max-width:90vw;transition:.4s;z-index:30;visibility:hidden}
+#toast.on{translate:-50% 0;visibility:visible}
+#cur{position:fixed;left:-18px;top:-18px;width:36px;height:36px;border:1px solid #b8964f;border-radius:50%;pointer-events:none;z-index:40;opacity:0}
+.js .r{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}
+.js .r.in{opacity:1;transform:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes morph{50%{border-radius:56% 44% 46% 54%/54% 58% 42% 46%}to{border-radius:44% 56% 52% 48%/58% 48% 52% 42%;transform:translateY(-18px) rotate(8deg)}}
+@keyframes bob{50%{transform:translateY(6px)}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+@media(max-width:860px){
+#burger{display:block}
+#menu{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:flex-start;padding:1.5rem;border-bottom:1px solid var(--line);max-height:calc(100vh - 72px);overflow:auto}
+#menu.open{display:flex}
+#menu a{padding:.4rem 0}#menu .btn{padding:.65rem 1.3rem}
+.two,#works,.three{grid-template-columns:1fr}
+.int,.int:nth-child(n){grid-column:1/-1}
+.words{max-width:340px;width:100%;margin:auto}
+.b2{left:4%;top:5%}.b3{right:4%;bottom:4%}
+}
+@media(max-width:480px){.fields{columns:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .r{opacity:1;transform:none}}
+</style>
+<noscript><style>#burger{display:none}</style></noscript>
+</head>
+<body id="top">
+<header><nav class="wrap" aria-label="Main">
+<a class="logo" href="#top"><i>S</i><span>SANU<small>DIGITAL JOURNEY</small></span></a>
+<button id="burger" aria-label="Menu" aria-controls="menu" aria-expanded="false">☰</button>
+<div id="menu"><a href="#intro">INTRODUCTION</a><a href="#about">ABOUT</a><a href="#projects">PROJECTS</a><a href="#interests">INTERESTS</a><a href="#contact">CONTACT</a><a class="btn" href="#projects">EXPLORE</a></div>
+</nav></header>
+<main>
+<section class="hero" id="intro">
+<svg class="orbit" viewBox="0 0 1000 1000" aria-hidden="true"><g><circle cx="500" cy="500" r="440" stroke-width="26" stroke-dasharray="1 5" opacity=".28"/><circle cx="500" cy="500" r="427" opacity=".3"/><circle cx="500" cy="500" r="453" opacity=".3"/><ellipse cx="500" cy="500" rx="475" ry="440" opacity=".2"/></g></svg>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="wrap">
+<p class="k badge">INDEPENDENT MIND · EST. 2026</p>
+<h1>Exploring the <em>Universe of Ideas.</em></h1>
+<div>
+<p class="sub">Between code, mathematics, science, and philosophy, I explore ideas and turn curiosity into creation.</p>
+<p class="fine">An independent learner from India, fascinated by technology, logic, and the endless possibilities of the digital world.</p>
+<a class="disc" href="#about">DISCOVER<b aria-hidden="true">↓</b></a>
+</div>
+</div>
+</section>
+
+<section id="about"><div class="wrap two">
+<div class="words r" aria-hidden="true"><span>logic,</span><span>wonder</span><span>&amp; code.</span></div>
+<div class="r">
+<p class="k">BEHIND THE CODE</p>
+<h2>A Curious Mind, Always Exploring.</h2>
+<p class="lead">I’m Sanu, a student from India who enjoys programming, mathematics, physics and philosophy. I want to know how technology works beneath the surface, not only how to use it.</p>
+<p>I learn by experimenting: trying ideas in code, working through logical problems and building small digital projects on my own.</p>
+<dl><div><dt>From</dt><dd>India 🇮🇳</dd></div><div><dt>Languages</dt><dd>English, Hindi, Bengali</dd></div><div><dt>Nature</dt><dd>Curious, analytical, introverted and imaginative</dd></div></dl>
+</div>
+</div></section>
+
+<section id="interests"><div class="wrap">
+<p class="k">THE THINGS THAT SHAPE MY THINKING</p>
+<h2>Five ways of looking at the world.</h2>
+<div id="ints"></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<p class="k">EXPERIMENTS &amp; CREATIONS</p>
+<h2>Ideas, tested by building them.</h2>
+<div id="works"></div>
+</div></section>
+
+<section id="technical"><div class="wrap r">
+<p class="k">BEYOND THE SCREEN</p>
+<h2>What I’m exploring now.</h2>
+<ul class="langs" aria-label="Programming languages"><li>C++</li><li>Python</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+<ul class="fields" aria-label="Fields"><li>Artificial Intelligence</li><li>Machine Learning</li><li>Cybersecurity</li><li>Web Development</li><li>Android Development</li><li>Creative Coding</li></ul>
+</div></section>
+
+<section class="notes"><div class="wrap r">
+<p class="k">NOTES FROM A CURIOUS MIND</p>
+<blockquote>“Curiosity is the beginning of every discovery.”</blockquote>
+<div class="three">
+<div><h3>On knowledge</h3><p>Knowing the name of a thing is not the same as knowing how it works. The second takes longer, and it is worth the time.</p></div>
+<div><h3>On creation</h3><p>Science tests what we imagine. Imagination gives science something new to test.</p></div>
+<div><h3>On questions</h3><p>The ideas that feel most obvious may be the ones we have examined least. Ask anyway.</p></div>
+</div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap r">
+<p class="k">LET’S CONNECT</p>
+<h2>Every interesting idea begins with a conversation.</h2>
+<a class="btn" href="mailto:thonpy745@gmail.com">START A CONVERSATION</a>
+<ul class="reach">
+<li><a href="mailto:thonpy745@gmail.com"><span>Email</span>thonpy745@gmail.com</a></li>
+<li><a href="https://wa.me/919647082552" target="_blank" rel="noopener"><span>WhatsApp</span>+91 96470 82552</a></li>
+<li><a href="tel:+919647082552"><span>Call</span>+91 96470 82552</a></li>
+<li><a href="https://github.com/my-sanu" target="_blank" rel="noopener"><span>GitHub</span>github.com/my-sanu</a></li>
+<li><a href="https://instagram.com/index.username" target="_blank" rel="noopener"><span>Instagram</span>@index.username</a></li>
+</ul>
+</div></section>
+</main>
+<footer><div class="wrap"><span>SANU © 2026</span><em>Built with curiosity, logic, and imagination.</em><a class="btn alt" href="#top">Back to top ↑</a></div></footer>
+<div id="toast" role="status"></div><div id="cur" aria-hidden="true"></div>
+
+<script>
+/* ===== PROJECT LINKS ===== */
+/* github, live, image: paste a URL (or image file name) when ready */
+const PROJECTS=[
+{name:"SANU AI",text:"An experimental concept for a personal AI assistant.",tags:["AI","Python","Concept"],github:"",live:"",image:"",c:"#e4deef",art:'<svg viewBox="0 0 200 120"><circle cx="100" cy="60" r="12" fill="currentColor"/><circle cx="100" cy="60" r="28"/><circle cx="100" cy="60" r="46" stroke-dasharray="2 6"/><ellipse cx="100" cy="60" rx="90" ry="22"/></svg>'},
+{name:"SANU WORLD",text:"A personal digital space for exploring web design and creative development.",tags:["HTML","CSS","JavaScript"],github:"",live:"",image:"",c:"#ebe3d5",art:'<svg viewBox="0 0 200 120"><circle cx="100" cy="60" r="48"/><ellipse cx="100" cy="60" rx="22" ry="48"/><path d="M52 60h96M60 35h80M60 85h80"/></svg>'},
+{name:"SANKI BYTES",text:"A cyberpunk-inspired endless runner concept with neon visuals and interactive play.",tags:["Game concept","Cyberpunk"],github:"",live:"",image:"",c:"#211d2d;color:#c9a8ff",art:'<svg viewBox="0 0 200 120"><path d="M0 70h200M100 70 0 120M100 70 50 120M100 70v50M100 70l50 50M100 70l100 50M8 86h184M0 104h200M20 70V42h18v28M45 70V25h14v45M140 70V34h20v36M168 70V50h14v20"/><circle cx="100" cy="40" r="20" stroke="#ff9bd2"/></svg>'},
+{name:"ASCII VISION",text:"A creative project that transforms video frames into colorful ASCII art.",tags:["Python","JavaScript","Video"],github:"",live:"",image:"",c:"#1f1e1b",art:'<pre aria-hidden="true" style="font:14px/1.15 monospace;color:#c4b7df">  .:-=+*#%@#*+=-:.\n <span style="color:#e2c27a">:=*#@@@%##%@@@#*=:</span>\n=#@@*:   @@   :*@@#=\n <span style="color:#9fd3b4">:=*#@@@%##%@@@#*=:</span>\n  .:-=+*#%@#*+=-:.</pre>'},
+{name:"MAC MANAGER",text:"An Android utility app concept exploring device management.",tags:["Android","Utility concept"],github:"",live:"",image:"",c:"#e0e4da",art:'<svg viewBox="0 0 200 120"><rect x="72" y="8" width="56" height="104" rx="9"/><path d="M92 16h16M82 36h36M82 52h24M82 68h30"/><circle cx="100" cy="92" r="10"/></svg>'},
+{name:"CREATIVE WEB EXPERIMENTS",text:"Small experiments with animation and interactive interfaces.",tags:["HTML","CSS","JavaScript","Animation"],github:"",live:"",image:"",c:"#efe0dc",art:'<span style="font:italic 4.5rem var(--serif)">&lt;/&gt;</span>'}];
+const INTERESTS=[
+["Programming","Exploring C++, Python, JavaScript, and the art of turning logic into working applications.","M22 18 8 32l14 14M42 18l14 14-14 14M36 12 28 52"],
+["Mathematics","Finding patterns, understanding abstract concepts, and appreciating the language of logic.","M32 8 58 54H6ZM32 23 45 46H19ZM32 8v46"],
+["Physics","Exploring the laws of nature, space, energy, and the fundamental structure of reality.","M4 32a28 10 0 1 0 56 0a28 10 0 1 0-56 0M18 56C9 51 37 3 46 8s-19 53-28 48M46 56C55 51 27 3 18 8s19 53 28 48"],
+["Philosophy","Questioning assumptions, exploring existence, and thinking beyond conventional perspectives.","M6 32q26-34 52 0Q32 66 6 32ZM22 32a10 10 0 1 0 20 0a10 10 0 1 0-20 0"],
+["Artificial Intelligence","Exploring machine learning, intelligent systems, and the future of human-computer interaction.","M12 14 32 32 12 50M52 14 32 32l20 18M12 14v36M52 14v36M12 14h40M12 50h40"]];
+
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+document.documentElement.classList.add("js");
+$("#ints").innerHTML=INTERESTS.map(([n,t,d])=>`<div class="int r"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="${d}"/></svg><h3>${n}</h3><p>${t}</p></div>`).join("");
+$("#works").innerHTML=PROJECTS.map((p,i)=>`<article class="r"><div class="art" style="--c:${p.c.split(";")[0]};${p.c.split(";")[1]||""}">${p.image?`<img src="${p.image}" alt="${p.name} preview" loading="lazy">`:p.art}</div><h3><small class="k">0${i+1}</small> ${p.name}</h3><p>${p.text}</p><ul class="tags">${p.tags.map(t=>`<li>${t}</li>`).join("")}</ul><div class="acts"><a class="btn alt" data-url="${p.github}">GitHub</a>${p.live?`<a class="btn" data-url="${p.live}">Live Demo</a>`:""}</div></article>`).join("");
+
+let timer;
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(timer);timer=setTimeout(()=>t.classList.remove("on"),2500)}
+$$("[data-url]").forEach(a=>{
+ const url=a.dataset.url;
+ if(url){a.href=url;a.target="_blank";a.rel="noopener"}
+ else{a.href="#";a.setAttribute("role","button");a.onclick=e=>{e.preventDefault();toast("This link is coming soon.")}}
+});
+
+const burger=$("#burger"),menu=$("#menu");
+function setMenu(o){menu.classList.toggle("open",o);burger.setAttribute("aria-expanded",o);burger.textContent=o?"✕":"☰"}
+burger.onclick=()=>setMenu(!menu.classList.contains("open"));
+menu.onclick=e=>{if(e.target.closest("a"))setMenu(false)};
+addEventListener("keydown",e=>{if(e.key==="Escape")setMenu(false)});
+
+if("IntersectionObserver" in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.08});
+ $$(".r").forEach(el=>io.observe(el));
+}else $$(".r").forEach(el=>el.classList.add("in"));
+
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches){
+ const hero=$(".hero");
+ addEventListener("scroll",()=>
